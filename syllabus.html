@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BCA Semester 1 Syllabus</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            font-family: "Poppins", sans-serif;
+            background: linear-gradient(135deg, #d4e4ff, #f5e1ff);
+            padding-bottom: 40px;
+        }
+
+        header{
+            background: linear-gradient(135deg, #0048ff, #9400ff);
+            color: white;
+            text-align: center;
+            padding: 25px;
+            font-size: 30px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        .container{
+            width: 95%;
+            max-width: 1100px;
+            margin: auto;
+            margin-top: 25px;
+        }
+
+        .subject-box{
+            background: rgba(255, 255, 255, 0.8);
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+            transition: 0.3s;
+        }
+
+        .subject-box:hover{
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+        }
+
+        .subject-box h2{
+            color: #4a00c8;
+            margin-bottom: 10px;
+        }
+
+        .unit-title{
+            margin-top: 15px;
+            font-size: 18px;
+            font-weight: bold;
+            background: linear-gradient(135deg, #6800ff, #ff00c8);
+            color: white;
+            padding: 8px 12px;
+            border-radius: 8px;
+            display: inline-block;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+        }
+
+        ul{
+            margin-left: 20px;
+            margin-top: 8px;
+            line-height: 1.6;
+        }
+
+        ul li{
+            background: white;
+            margin-bottom: 6px;
+            padding: 8px 12px;
+            border-radius: 8px;
+            list-style: none;
+            font-size: 15px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            border-left: 5px solid #7a00ff;
+            transition: 0.2s;
+        }
+
+        ul li:hover{
+            background: #f4e5ff;
+            transform: translateX(4px);
+        }
+
+        /* Mobile responsive */
+        @media(max-width: 600px){
+            header{
+                font-size: 22px;
+            }
+            .unit-title{
+                font-size: 16px;
+            }
+            ul li{
+                font-size: 14px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+<header>BCA Semester 1 – Syllabus</header>
+
+<div class="container">
+
+    <!-- SUBJECT 1 -->
+    <div class="subject-box">
+        <h2>1) Mathematics for Modern Computing Applications (ETCCCA101)</h2>
+
+        <p class="unit-title">Unit 1 – Linear Algebra Basics</p>
+        <ul>
+            <li>Vectors & matrices</li>
+            <li>Simple linear equations</li>
+            <li>Matrix applications</li>
+            <li>Matrix operations using Python</li>
+        </ul>
+
+        <p class="unit-title">Unit 2 – Probability & Statistics</p>
+        <ul>
+            <li>Probability basics</li>
+            <li>Normal & binomial distributions</li>
+            <li>Mean, median, mode</li>
+            <li>Hypothesis testing intro</li>
+        </ul>
+
+        <p class="unit-title">Unit 3 – Calculus & Optimization</p>
+        <ul>
+            <li>Derivatives & integrals</li>
+            <li>Optimization with graphs</li>
+            <li>Role of calculus</li>
+            <li>Gradient descent</li>
+        </ul>
+
+        <p class="unit-title">Unit 4 – Numerical Methods</p>
+        <ul>
+            <li>Bisection & Newton-Raphson</li>
+            <li>Numerical integration</li>
+            <li>Error checking</li>
+            <li>Python applications</li>
+        </ul>
+    </div>
+
+
+    <!-- SUBJECT 2 -->
+    <div class="subject-box">
+        <h2>2) Foundation of Web Development (ETCCWD102)</h2>
+
+        <p class="unit-title">Unit 1 – HTML Basics</p>
+        <ul>
+            <li>Structure, tags, lists, forms</li>
+            <li>Semantic HTML</li>
+            <li>Mini project: profile webpage</li>
+        </ul>
+
+        <p class="unit-title">Unit 2 – CSS Fundamentals</p>
+        <ul>
+            <li>Selectors, colors, fonts</li>
+            <li>Box model, flexbox</li>
+            <li>Responsive design</li>
+            <li>Mini project: portfolio</li>
+        </ul>
+
+        <p class="unit-title">Unit 3 – JavaScript Basics</p>
+        <ul>
+            <li>Variables, loops, functions</li>
+            <li>Events, arrays</li>
+            <li>Mini project: quiz</li>
+        </ul>
+
+        <p class="unit-title">Unit 4 – Final Web Project</p>
+        <ul>
+            <li>Responsive webpage</li>
+            <li>Combine HTML + CSS + JS</li>
+        </ul>
+    </div>
+
+
+    <!-- SUBJECT 3 -->
+    <div class="subject-box">
+        <h2>3) Problem Solving with Python (ETCCCPP103)</h2>
+
+        <p class="unit-title">Unit 1 – Python Basics</p>
+        <ul>
+            <li>History, variables, data types</li>
+            <li>Operators & strings</li>
+        </ul>
+
+        <p class="unit-title">Unit 2 – Control Flow</p>
+        <ul>
+            <li>If, loops, functions</li>
+            <li>Lambda & recursion</li>
+            <li>Lists, sets, dictionaries</li>
+        </ul>
+
+        <p class="unit-title">Unit 3 – OOP & File Handling</p>
+        <ul>
+            <li>Classes, objects</li>
+            <li>Inheritance, polymorphism</li>
+            <li>File read/write</li>
+            <li>Exception handling</li>
+        </ul>
+
+        <p class="unit-title">Unit 4 – Data Handling</p>
+        <ul>
+            <li>Matplotlib charts</li>
+            <li>Pandas dataframes</li>
+            <li>NumPy arrays</li>
+        </ul>
+    </div>
+
+
+    <!-- SUBJECT 4 -->
+    <div class="subject-box">
+        <h2>4) Essentials of Computer Science & Career Skills (ECCCS104)</h2>
+
+        <p class="unit-title">Unit 1 – Computer Fundamentals</p>
+        <ul>
+            <li>History, CPU, memory</li>
+            <li>Number systems</li>
+            <li>Flowcharts & pseudocode</li>
+            <li>Tech ethics</li>
+        </ul>
+
+        <p class="unit-title">Unit 2 – Linux Essentials</p>
+        <ul>
+            <li>Kernel, shell</li>
+            <li>Commands: ls, cp, rm</li>
+            <li>Permissions: chmod</li>
+            <li>Shell scripting</li>
+        </ul>
+
+        <p class="unit-title">Unit 3 – Tech Domains & Careers</p>
+        <ul>
+            <li>Web dev, AI, cybersecurity</li>
+            <li>Project on tech domain</li>
+        </ul>
+
+        <p class="unit-title">Unit 4 – Tools for Coding</p>
+        <ul>
+            <li>VS Code, Jupyter</li>
+            <li>Git & GitHub</li>
+            <li>Markdown</li>
+        </ul>
+
+        <p class="unit-title">Unit 5 – Career Skills</p>
+        <ul>
+            <li>SMART goals</li>
+            <li>Certifications</li>
+            <li>Digital portfolio</li>
+        </ul>
+    </div>
+
+
+    <!-- SUBJECT 5 -->
+    <div class="subject-box">
+        <h2>5) Data Visualization Using Power BI (SEC037)</h2>
+
+        <p class="unit-title">Unit 1 – Intro to Data Visualization</p>
+        <ul>
+            <li>BI tools, Power BI interface</li>
+            <li>Importing data</li>
+        </ul>
+
+        <p class="unit-title">Unit 2 – Power Query</p>
+        <ul>
+            <li>Cleaning, filtering, shaping</li>
+            <li>DAX basics</li>
+        </ul>
+
+        <p class="unit-title">Unit 3 – Visualizations</p>
+        <ul>
+            <li>Charts, dashboards</li>
+            <li>Slicers, filters</li>
+        </ul>
+
+        <p class="unit-title">Unit 4 – Publishing</p>
+        <ul>
+            <li>Power BI Service</li>
+            <li>Data refresh</li>
+            <li>RLS security</li>
+        </ul>
+    </div>
+
+
+    <!-- SUBJECT 6 -->
+    <div class="subject-box">
+        <h2>6) Foundations of Data-Driven Decision Making (SEC)</h2>
+
+        <p class="unit-title">Unit 1 – Intro</p>
+        <ul>
+            <li>Descriptive & predictive models</li>
+            <li>Data-informed mindset</li>
+        </ul>
+
+        <p class="unit-title">Unit 2 – Data Collection</p>
+        <ul>
+            <li>Qualitative vs quantitative</li>
+            <li>Missing values & ethics</li>
+        </ul>
+
+        <p class="unit-title">Unit 3 – Data Analysis</p>
+        <ul>
+            <li>Mean, median, mode</li>
+            <li>Charts: bar, histogram</li>
+        </ul>
+
+        <p class="unit-title">Unit 4 – Decision Strategies</p>
+        <ul>
+            <li>KPIs</li>
+            <li>Presenting insights</li>
+            <li>Pitfalls</li>
+        </ul>
+    </div>
+
+</div>
+
+</body>
+</html>
